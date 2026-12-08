@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "rxjs": "7.8.1",
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/jest": "^29.5.12",
